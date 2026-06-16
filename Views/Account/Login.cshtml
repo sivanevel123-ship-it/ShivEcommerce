@@ -1,0 +1,31 @@
+﻿@model EcommerceMVC.Models.LoginViewModel
+
+<h2>Login</h2>
+
+<form method="post">
+
+    <p>
+        Username<br />
+        <input asp-for="Username" />
+    </p>
+
+    <p>
+        Password<br />
+        <input asp-for="Password" type="password" />
+    </p>
+
+    <button type="submit">
+        Login
+    </button>
+
+</form>
+
+@if (ViewBag.Message != null)
+{
+    <p>@ViewBag.Message</p>
+}
+
+<p>
+    New User?
+    <a href="/Account/Signup">Sign Up</a>
+</p>

@@ -1,0 +1,57 @@
+﻿@model List<EcommerceMVC.Models.Product>
+
+<h2 class="text-center mb-4">
+    Product Catalog
+</h2>
+
+<div class="text-end mb-3">
+
+    <a href="/Cart"
+       class="btn btn-warning">
+        View Cart
+    </a>
+
+</div>
+
+<div class="row">
+
+    @foreach (var item in Model)
+    {
+        <div class="col-md-3 mb-4">
+
+            <div class="card h-100 shadow">
+
+                <img src="@item.ImageUrl"
+                     class="card-img-top"
+                     style="height:220px; object-fit:cover;" />
+
+                <div class="card-body text-center">
+
+                    <h5>@item.Name</h5>
+
+                    <p>@item.Description</p>
+
+                    <h6>₹@item.Price</h6>
+
+                    <a href="/Cart/AddToCart?id=@item.Id&name=@item.Name&description=@item.Description&price=@item.Price&imageUrl=@item.ImageUrl"
+                       class="btn btn-primary">
+                        Add to Cart
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+    }
+
+</div>
+
+<div class="text-center mt-4">
+
+    <a href="/Account/Logout"
+       class="btn btn-danger">
+        Logout
+    </a>
+
+</div>

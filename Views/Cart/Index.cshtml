@@ -1,0 +1,80 @@
+﻿@model List<EcommerceMVC.Models.Product>
+
+<h2 class="text-center">
+    Shopping Cart
+</h2>
+
+@if (Model.Count == 0)
+{
+    <div class="alert alert-warning">
+        Your cart is empty.
+    </div>
+}
+<div class="text-center mt-3">
+
+    <a href="/Checkout"
+       class="btn btn-success">
+        Proceed To Payment
+    </a>
+
+</div>
+else
+{
+<table class="table table-bordered">
+
+    <thead>
+
+        <tr>
+            <th>Image</th>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Price</th>
+        </tr>
+
+    </thead>
+
+    <tbody>
+
+        @foreach (var item in Model)
+        {
+            <tr>
+
+                <td>
+                    <img src="@item.ImageUrl"
+                         width="100"
+                         height="100" />
+                </td>
+
+                <td>
+                    @item.Name
+                </td>
+
+                <td>
+                    @item.Description
+                </td>
+
+                <td>
+                    ₹@item.Price
+                </td>
+
+            </tr>
+        }
+
+    </tbody>
+
+</table>
+
+<h4 class="text-end">
+    Total:
+    ₹@Model.Sum(x => x.Price)
+</h4>
+}
+
+<div class="text-center mt-3">
+
+    <a href="/Product"
+       class="btn btn-primary">
+        Continue Shopping
+    </a>
+
+</div>

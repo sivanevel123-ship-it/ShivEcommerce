@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "RO44VMM3WW4vl0Z5q2osw/pf3OES0RATyHRy4LZ2mYHDXZ0FHCm6S/BLL/ezHetv6XPnpYPfMARMYynzRNYq9g==",
+  "success": true,
+  "projectFilePath": "/Users/chandru/Shivany/Ecommerce/Ecommerce/Ecommerce.csproj",
+  "expectedPackageFiles": [
+    "/Users/chandru/.nuget/packages/nugetpackagemanager/1.0.0/nugetpackagemanager.1.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

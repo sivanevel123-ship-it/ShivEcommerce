@@ -1,0 +1,7 @@
+﻿body {
+    background: linear-gradient( rgba(173, 216, 230, 0.5), rgba(173, 216, 230, 0.5) ), url('/images/shopping-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
